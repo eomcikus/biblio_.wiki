@@ -1,11 +1,11 @@
 # Bibliophile
 ## First Features
 Feature one:
-Book Shelves
-- Logged in users can create a shelf of books
-- Logged in users can see the books on a single shelf
-- Logged in users can edit the books on a shelf
-- Logged in users can delete the shelf 
+Books
+- Logged in users can create a new book listing
+- Logged in users can see the books created by users
+- Logged in users can edit the books they have created
+- Logged in users can delete the books they have created
 
 Feature Two:
 Reviews
