@@ -5,9 +5,12 @@
      * I can make a new book entry
        * So I can share my favorite books with my friends. 
 - As a logged in user, I want to be able to see all books
-  * When I'm on the /all page:
+  * When I'm on the /books page:
      * I can view the books on a page
        * So I can learn about new books 
+  *When I'm on the /books/:bookId page:
+     * I can view a specific book and information about it and its reviews.
+       * So I can decide if I want to read the book.
 - As a logged in user, I can update books
   * When I'm on the /books/:bookId/edit page;
     * I can edit the book if i created this book entry
