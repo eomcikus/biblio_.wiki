@@ -11,8 +11,8 @@ Feature Two:
 Reviews
 - Logged in user can create a review
 - Logged in user can read reviews
-- Logged in user can edit a review
-- Logged in user can delete a review
+- Logged in user can edit a review they made
+- Logged in user can delete a review they made
 
 ## Future Features
 Feature Three:
