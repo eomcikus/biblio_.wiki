@@ -1,19 +1,19 @@
-## Feature one: Bookshelves 
+## Feature one: Books
 
-- As a logged in user, I want to be able to create a new bookshelf
-  * When I'm on the /new-bookshelf page:
-     * I can make a collection of books for a bookshelf
+- As a logged in user, I want to be able to create a new book
+  * When I'm on the /books page:
+     * I can make a new book entry
        * So I can share my favorite books with my friends. 
-- As a logged in user, I want to be able to see the contents of a shelf of books
-  * When I'm on the /:bookshelfId page:
+- As a logged in user, I want to be able to see all books
+  * When I'm on the /all page:
      * I can view the books on a page
-       * So I can learn about new books or connect with other users about shared interests
-- As a logged in user, I can update bookshelves
-  * When I'm on the /:bookshelfId/edit page;
-    * I can edit the books on my shelf
+       * So I can learn about new books 
+- As a logged in user, I can update books
+  * When I'm on the /books/:bookId/edit page;
+    * I can edit the book if i created this book entry
       *To keep others updated on my favorite books
-- As a logged in user, I can delete bookshelves
-  * When I'm on the /:bookshelfId page:
+- As a logged in user, I can delete books
+  * When I'm on the /books/:bookId
      * I can delete the bookshelf
        * To keep my profile up to date
 
